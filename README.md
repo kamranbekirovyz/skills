@@ -47,3 +47,11 @@ Used a skill? Tell me how it went so I can improve it: [@kamranbekirovyz](https:
 ## 🔗 Links
 
 [flutterskills.md](https://flutterskills.md) · [flutterpro.design](https://flutterpro.design) · [@kamranbekirovyz](https://x.com/kamranbekirovyz)
+
+---
+
+<p align="center">
+  <a href="https://kamranbekirov.com" target="_blank" rel="noopener"><img src=".github/assets/kamran.png" alt="Kamran Bekirov" width="72" height="72" /></a>
+</p>
+
+<p align="center">These skills are a reflection of my experience. Want more of it in your Flutter app? <a href="https://kamranbekirov.com" target="_blank" rel="noopener">Hire me</a></p>
