@@ -1,8 +1,10 @@
 # flutterskills.md
 
-Skills for building beautiful Flutter apps with AI coding agents.
+Skills that help your AI agent build beautiful Flutter apps, the way I would.
 
-Built from [my experience](https://kamranbekirov.com) building 80+ Flutter apps and stuff I share on [FlutterPro.Design](https://flutterpro.design).
+I've been building with Flutter for 6 years: 80+ mobile apps, plus a bunch of web and desktop ones. Along the way I kept noticing the same small things that make an app feel right, and I made the same mistakes more than once before they stuck.
+
+These skills are those lessons, so your agent gets them right the first time and you don't have to learn them the hard way like [I did](https://kamranbekirov.com). I also write about each one on [FlutterPro.Design](https://flutterpro.design).
 
 ## 🪄 Skills
 
@@ -16,9 +18,15 @@ npx skills add kamranbekirovyz/skills --skill flutter-improve-design
 
 Then run `/flutter-improve-design` in your Flutter project.
 
-### flutter-design-taste
+### flutter-ui-essentials
 
-Enable it while building Flutter apps with your agent: it makes the best UI/UX decisions from the start, so screens come out right the first time instead of getting fixed in review later. Coming soon.
+Run it before your agent writes Flutter UI, so the everyday details come out right in the first draft: the right keyboard for each field, dates and numbers formatted for humans, images that load smoothly without layout jumps, lists that don't hide under the system bar, and never a "null" on screen.
+
+```sh
+npx skills add kamranbekirovyz/skills --skill flutter-ui-essentials
+```
+
+Then run `/flutter-ui-essentials` in your Flutter project, before you ask for a screen.
 
 ### Roadmap
 
@@ -27,6 +35,7 @@ Enable it while building Flutter apps with your agent: it makes the best UI/UX d
 - `/flutter-improve-accessibility`
 - `/flutter-improve-performance`
 - `/flutter-improve-web`
+- `/flutter-add-skeleton-loading`
 - `/flutter-add-localization`
 - `/flutter-add-home-widget`
 - `/flutter-analyze-app-size`
