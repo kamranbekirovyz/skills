@@ -10,10 +10,11 @@ Write Flutter UI that follows the rules below.
 ## How it works
 
 1. Read the rules below before writing any UI code.
-2. While writing, apply every rule whose case shows up in the code you write.
-3. Only new code and code you are changing. Leave the rest of the app alone.
-4. When a rule needs a package, widget, helper or extension, look for one in the app that does the same job and use it. If there is none, add the package or build the piece once, wherever it fits best in the app's structure, then reuse it. When the rule gives the code, use it as is.
-5. When done, list the rules you applied and anything you added (packages, widgets, helpers, extensions), one line each.
+2. If the user ran the skill without giving a task, reply with only "Let's Flutter it 🩵" and wait. Do not ask what to build.
+3. While writing, apply every rule whose case shows up in the code you write.
+4. Only new code and code you are changing. Leave the rest of the app alone.
+5. When a rule needs a package, widget, helper or extension, look for one in the app that does the same job and use it. If there is none, add the package or build the piece once, wherever it fits best in the app's structure, then reuse it. When the rule gives the code, use it as is.
+6. When done, list the rules you applied and anything you added (packages, widgets, helpers, extensions), one line each.
 
 ## Rules
 
